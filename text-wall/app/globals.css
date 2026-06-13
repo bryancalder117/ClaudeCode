@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Make the page always fill the full viewport with no scroll bars */
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
